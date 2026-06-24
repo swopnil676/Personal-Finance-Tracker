@@ -1,0 +1,37 @@
+date,amount,category,description
+01-05-2026,1000,Income,Salary
+02-05-2026,50,Expense,Groceries
+03-05-2026,150,Expense,Utilities
+04-05-2026,200,Income,Freelance Work
+05-05-2026,75,Expense,Restaurant
+06-05-2026,100,Expense,Transport
+07-05-2026,500,Income,Bonus
+08-05-2026,30,Expense,Snacks
+09-05-2026,250,Income,Stock Dividends
+10-05-2026,90,Expense,Entertainment
+11-05-2026,60,Expense,Coffee
+12-05-2026,120,Expense,Gas
+13-05-2026,80,Expense,Books
+14-05-2026,150,Expense,Clothing
+15-05-2026,1100,Income,Salary
+16-05-2026,40,Expense,Stationery
+17-05-2026,180,Expense,Utilities
+18-05-2026,250,Income,Freelance Work
+19-05-2026,70,Expense,Restaurant
+20-05-2026,130,Expense,Transport
+21-05-2026,600,Income,Bonus
+22-05-2026,35,Expense,Snacks
+23-05-2026,300,Income,Stock Dividends
+24-05-2026,100,Expense,Entertainment
+25-05-2026,55,Expense,Coffee
+26-05-2026,140,Expense,Gas
+27-05-2026,90,Expense,Books
+28-05-2026,170,Expense,Clothing
+29-05-2026,1200,Income,Salary
+30-05-2026,45,Expense,Stationery
+31-05-2026,190,Expense,Utilities
+20-05-2025,124,Expense,Groceries
+03-07-2026,3200.0,Income,shopping
+
+03-06-2026,1000.0,Expense,Food
+04-06-2026,900.0,Income,Rent
